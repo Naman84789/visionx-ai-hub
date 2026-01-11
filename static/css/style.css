@@ -1,0 +1,64 @@
+/* Simple dark theme and centered layout */
+:root{
+  --bg: #0f1115;
+  --card: #111217;
+  --muted: #9aa3b2;
+  --accent: #4f9dff;
+}
+
+html,body{
+  height:100%;
+  margin:0;
+  font-family:Segoe UI, Roboto, Arial, sans-serif;
+  background:var(--bg);
+  color:#e6eef6;
+}
+
+.container{
+  min-height:100vh;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+  padding:2rem;
+}
+
+h1{
+  margin:0 0 0.5rem 0;
+  font-size:2.25rem;
+}
+
+.lead{
+  color:var(--muted);
+  margin:0 0 1.25rem 0;
+}
+
+.grid{
+  display:flex;
+  gap:1rem;
+  flex-wrap:wrap;
+  justify-content:center;
+  margin-bottom:1.25rem;
+}
+
+.module{
+  background:linear-gradient(180deg, rgba(255,255,255,0.03), transparent);
+  border:1px solid rgba(255,255,255,0.04);
+  color:var(--accent);
+  padding:0.65rem 1rem;
+  border-radius:8px;
+  cursor:pointer;
+  min-width:200px;
+  transition:transform .12s ease, box-shadow .12s ease;
+}
+
+.module:hover{
+  transform:translateY(-3px);
+  box-shadow:0 6px 18px rgba(15,17,21,0.6);
+}
+
+.small{
+  color:var(--muted);
+  font-size:0.9rem;
+}

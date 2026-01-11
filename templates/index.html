@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>VisionX AI Hub</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}" />
+  </head>
+  <body>
+    <main class="container">
+      <h1>VisionX AI Hub</h1>
+      <p class="lead">A multi-feature AI web app — modules coming soon.</p>
+
+      <div class="grid">
+        <button class="module" id="imgProc">Image Processor (placeholder)</button>
+        <button class="module" id="pose">Pose Estimation (placeholder)</button>
+        <button class="module" id="objDet">Object Detection (placeholder)</button>
+      </div>
+
+      <p class="small">This is a starter template. Add routes and ML modules in Python as you go.</p>
+    </main>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+  </body>
+</html>
